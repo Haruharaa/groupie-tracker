@@ -6,19 +6,20 @@
     <title>{{ .Artist.Name }}</title>
     <link rel="stylesheet" href="/statics/style.css">
 </head>
-<body>
-    <div class="artist-page">
-        <a href="/" class="retour">← Retour à la liste</a>
+<body class="artist-body">
+    <header class="hdp2">
+        <div class="artist-page">
+            <a href="/" class="retour">← Retour à la liste</a>
 
-        <div class="artist-info">
-            <h1>{{ .Artist.Name }}</h1>
-            <img src="{{ .Artist.Image }}" alt="Photo de {{ .Artist.Name }}">
+            <div class="artist-info">
+                <h1 class="ouu">{{ .Artist.Name }}</h1>
+                <img src="{{ .Artist.Image }}" alt="Photo de {{ .Artist.Name }}">
 
-            <p class="creation-date">Création : {{ .Artist.CreationDate }}</p>
-            <p class="first-album">Premier album : {{ .Artist.FirstAlbum }}</p>
+                <p class="creation-date">Création : {{ .Artist.CreationDate }}</p>
+                <p class="first-album">Premier album : {{ .Artist.FirstAlbum }}</p>
 
-            <div class="members">
-            <h2>Membres</h2>
+                <div class="members">
+                <h2>Membres</h2>
             {{ if .Artist.Members }}
             <ul>
                 {{ range .Artist.Members }}

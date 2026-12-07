@@ -18,6 +18,11 @@ body {
     margin-bottom: 10px;
 }
 
+.hdp2 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.3), rgba(0, 0, 0, 0.3)), url('/statics/artistpage.jpg');
+    background-size: 50%;
+}
+
 
 /*On met le titre en évidence dans la bannière*/
 .ti {
@@ -71,7 +76,7 @@ text-decoration: underline;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 4px;
     width: 95%;
-    padding-top: 20px;
+    padding: 22px;
     border-style: groove;
     border-width: 1px;
     border-radius: 12px;
@@ -90,7 +95,13 @@ text-decoration: underline;
 
 /*On personnalise la barre latérale*/
 .sidebar {
-    background: #111415;
+    background-image: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.3)), url('/statics/sidebar.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    align-self: start;
     padding: 10px;
     border-radius: 11px;
 }
@@ -123,7 +134,7 @@ text-decoration: underline;
     font-size: small;
     margin-top: 4px;
     margin-bottom: 10px;
-    padding-bottom: 20px;
+    padding: 30px;
 }
 
 .carte:hover {
@@ -142,7 +153,7 @@ img {
 }
 
 .artist-page {
-    max-width: 1100px;
+    width: 55%;
     margin: 0 auto;
     padding: 20px;
 }
@@ -152,6 +163,27 @@ img {
     margin-bottom: 16px;
     text-decoration: none;
     color: #E65340;
+    border-style: double;
+    border-width: 2px;
+    border-color: #E65340;
+    border-radius: 11px;
+    border-bottom-width: 6px;
+    padding: 8px;
+}
+
+.retour:hover {
+    background-color: #111415;
+    box-shadow: 0 0 10px #E65340;
+    transition: box-shadow 0.2s ease-in-out;
+}
+
+.ouu {
+    background-color: #1C1D1D;
+    padding: 20px;
+    border-style: double;
+    border-width: 2px;
+    border-color: #E65340;
+    border-radius: 11px;
 }
 
 .artist-info, .concert-carte {
@@ -163,6 +195,20 @@ img {
     padding: 20px;
     text-align: center;
     margin: 10px;
+}
+
+.concert-carte {
+    border-style: double;
+    border-width: 2px;
+    border-color: #E65340;
+    border-radius: 11px;
+    border-bottom-width: 6px;
+    padding: 8px;
+}
+
+.concert, h2 {
+    text-decoration: underline;
+    text-underline-offset: 7px;
 }
 
 .members {
@@ -185,4 +231,9 @@ li {
     color: #eaebec;
     text-decoration: none;
     list-style-type: square;
+}
+
+.artist-body {
+    padding: 10px;
+    border-radius: 11px;
 }

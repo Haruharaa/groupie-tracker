@@ -126,6 +126,12 @@ text-decoration: underline;
     padding-bottom: 20px;
 }
 
+.carte:hover {
+    background-color: #111415;
+    box-shadow: 0 0 10px #E65340;
+    transition: box-shadow 0.2s ease-in-out;
+}
+
 
 /*On personnalise les images des cartes*/
 img {
@@ -173,4 +179,10 @@ img {
     color: #8b8b8b;
     margin: 10px 0;
     font-style: italic;
+}
+
+li {
+    color: #eaebec;
+    text-decoration: none;
+    list-style-type: square;
 }

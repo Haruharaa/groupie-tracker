@@ -119,6 +119,36 @@ text-decoration: underline;
     padding-bottom: 20px;
 }
 
+button {
+    background-color: #E65340;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    padding: 3px 3px;
+    margin-left: 5px;
+    cursor: pointer;
+    font-family: "Space Grotesk", sans-serif;
+}
+
+button:hover {
+    background-color: #c13f2e;
+}
+
+button:active {
+    background-color: #a12f1f;
+    box-shadow: 0 4px rgba(170, 17, 35, 0.488);
+    transform: translateY(4px);
+}
+
+select {
+    cursor: pointer;
+}
+
+h3 {
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
+
 
 /*On stylise les cartes simultanément*/
 .carte {

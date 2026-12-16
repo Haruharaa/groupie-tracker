@@ -157,7 +157,7 @@ h4 {
 
 /*On stylise les cartes simultanément*/
 .carte {
-    height: 470px;
+    height: 270px; /*je raccourcis la hauteur des cartes*/
     background: #1C1D1D;
     border-style: double;
     border-width: 2px;
@@ -172,6 +172,37 @@ h4 {
     padding: 30px;
 }
 
+img,h2 {
+    margin-top: 0px;
+}
+
+.infos { /*p et li (date first album et membres)*/
+    position: absolute;
+    inset: 0;
+    color: #fff;
+    overflow: auto;
+}
+
+
+.infos {
+    opacity: 0;
+    visibility: hidden;
+}
+
+.infos:hover {
+    visibility: visible;
+    display: block;
+    background-color: rgba(0, 0, 0, 0.8);
+    transition: background-color 0.2s ease-in-out;
+}
+
+.txthover {
+    position: relative;
+    width: fit-content;
+    margin: 0 auto;
+}
+
+
 .carte:hover {
     background-color: #111415;
     box-shadow: 0 0 10px #E65340;
@@ -185,6 +216,7 @@ img {
     max-height: 200px;
     margin: 3px;
     border-radius: 5px;
+    box-shadow: 3px 8px #E65340;
 }
 
 .artist-page {

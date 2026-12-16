@@ -40,14 +40,18 @@
             <a href="/artist?id={{ .ID }}"> <!-- Lien vers la page de détail de l'artiste -->
                 <div class="carte">
                     <h2>{{ .Name }}</h2>
+                    <div class="txthover">
                     <img src="{{ .Image }}" alt="Photo du Groupe">
-                    <p id="date">{{ .CreationDate }}</p>
+                    <div class="infos">
                     <p>{{ .FirstAlbum }}</p>
                     <ul>
                         {{ range .Members }}
                         <li>{{ . }}</li>
                         {{ end }}
                     </ul>
+                    </div>
+                    </div>
+                    <p id="date">{{ .CreationDate }}</p>
                 </div>
             </a>
             {{ end }}
